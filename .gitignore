@@ -1,0 +1,18 @@
+# Godot 缓存
+.godot/
+*.translation
+
+# C# 编译输出
+bin/
+obj/
+.vs/
+*.user
+*.csproj.user
+
+# 游戏原版核心文件 (防止你不小心拷进来了导致侵权)
+sts2.dll
+0Harmony.dll
+
+# 你自己打包的成品可以忽略，因为稍后会单独传到 Release
+releases/
+*.pck
